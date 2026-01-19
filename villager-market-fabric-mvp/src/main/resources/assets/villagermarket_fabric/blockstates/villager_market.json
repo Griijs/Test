@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "villagermarket_fabric:block/villager_market" }
+  }
+}

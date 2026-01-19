@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "villagermarket_fabric",
+  "version": "${version}",
+  "name": "Villager Market (Fabric MVP)",
+  "description": "MVP remake of Villager Market: a block that lists nearby villager trades.",
+  "authors": ["Skritch"],
+  "contact": {
+    "sources": "https://github.com/MinecraftModDevelopmentMods/Villager-Market"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.skritch.villagermarket.VillagerMarketFabric"
+    ],
+    "client": [
+      "com.skritch.villagermarket.VillagerMarketFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
